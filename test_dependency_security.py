@@ -11,6 +11,7 @@ from packaging.version import Version
     ("package", "minimum"),
     [
         ("anyio", "4.14.2"),
+        ("certifi", "2026.10.18"),
         ("idna", "3.15"),
         ("pygments", "2.20.0"),
         ("pytest", "9.0.3"),
